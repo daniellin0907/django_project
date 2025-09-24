@@ -1,0 +1,53 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Django stuff
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+db.sqlite3
+
+# Environment & secrets
+.env
+*.env
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Byte-compiled / optimized / DLL files
+*.so
+
+# Migrations cache (optional - keep migrations/ folder but ignore compiled files)
+*/migrations/__pycache__/
+
+# Pip installer logs
+pip-log.txt
+
+# Pytest cache
+.pytest_cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+.cache
+
+# Local development settings (if you keep them separate)
+local_settings.py
+
+# Static and media files (if auto-generated)
+staticfiles/
+media/
